@@ -1,0 +1,20 @@
+{
+  "name": "unitypy",
+  "package": "UnityPy",
+  "version": "1.0.0",
+  "title": "مكتبة unitypy — مكتبة UnityPy للغة APL للغة APL",
+  "description": "مكتبة UnityPy للغة APL. كلمات عربية للغة APL تلف حزمة UnityPy.",
+  "entry": "unitypy_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "UnityPy"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "unitypy"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-unitypy"
+}
